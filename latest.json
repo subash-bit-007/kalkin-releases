@@ -1,11 +1,13 @@
 {
  "product": "Kalkin Intelligence",
- "version": "22.0",
+ "version": "23.0",
  "notes": [
-  "Ask Kalkin: one Proof button per finding, with what it means, a picture and a table from your bills, what to do today, and the full working",
-  "Kalkin AI checks every finding against your bills and corrects it when the figures say otherwise",
-  "New pictures: Pareto, histogram, 2x2 matrix, funnel and radar, drawn only where they help",
-  "Follow-up questions, units, rupee format and charts made clearer"
+  "Fix: screens now always show your latest bills (after an upload, a saved action, a review or a setting)",
+  "New look: Prism K colours, cleaner charts, the donut lists every part, Vendor movement as ranked bars",
+  "Exceptions: only bills above the PO rate; bills below it under For information",
+  "Tick boxes and Create action on Paid more than the best price, the rate grid and Negotiation (compare any number of vendors, print and Excel briefs)",
+  "What changed: click any change % to see bought more or less, price changed, new items and no longer bought",
+  "Vendor comparison: each vendor against the others in the same months; Saving up for grabs as a table"
  ],
  "support": {
   "whatsapp": "+91 7731925788",
@@ -13,9 +15,9 @@
   "videos": ""
  },
  "signupUrl": "https://script.google.com/macros/s/AKfycbyBdfhxgnZsZTQc87oA0sN_8i1RTv4ifYAvBRjrdElZjs4OCLxTSR1rbARTRIJZj8NE/exec",
- "download": "https://github.com/subash-bit-007/kalkin-releases/releases/download/v22.0/Kalkin.Intelligence.Setup.22.0.exe",
- "sha256": "ea86ff99d578da44a7149f3fef1dddb2a277b0c9374734da580c88255079c2d1",
- "size": 16993029,
- "sig": "A68OropKBXqhT0KcUUcYX7IkNmBO9rb8OC2AE-jsbs2GayEuNol3yY4qw0AI8jeSHgdb7d4LTqL2prc3p3EXBA",
+ "download": "https://github.com/subash-bit-007/kalkin-releases/releases/download/v23.0/Kalkin.Intelligence.Setup.23.0.exe",
+ "sha256": "6c63efc3a3e0edff222f4dbc0e7e520fbd5f989e684e458fd913b302bac52a41",
+ "size": 17023435,
+ "sig": "JIferc-9IUladaJkb9r7UkuMIYo2mjCm7eEFgIbXgjW8zatvvcLIRkQIQEjvIWh-Ap06WLv4TdfGpZ8pjd6WBw",
  "aiUrl": "https://kalkin-relay.kalkin-relay.workers.dev"
 }
